@@ -9114,8 +9114,7 @@ const uiMeta=m=>[[m.notes.length,'бөлім'],[m.cards.length,'карта'],[ui
 
 /* ---------- қаңқа: сол жақ мәзір + мобиль жолақтар ---------- */
 function topbar(){return h('header',{class:'mtop'},
-  h('a',{class:'brand',href:'#home'},h('img',{src:UI_LOGO,alt:'MedPazyl'}),h('span',{},'MedPazyl',h('small',{},'Медицина академиясы'))),
-  h('a',{class:'mtg',href:TELEGRAM,target:'_blank',rel:'noopener','aria-label':'Байланыс',html:uiSvg(UI_NI.tg)+'<span>Байланыс</span>'}))}
+  h('a',{class:'brand',href:'#home'},h('img',{src:UI_LOGO,alt:'MedPazyl'}),h('span',{},'MedPazyl',h('small',{},'1-курс · Органикалық химия'))))}
 /* сілтемедегі код (?code=...) — платформадан ашқанда кодты өзі енгізеді */
 (function(){try{const q=new URLSearchParams(location.search),v=(q.get('code')||'').trim().toUpperCase();if(!v)return;
   q.delete('code');const rest=q.toString();
@@ -9129,13 +9128,13 @@ function uiShell(active){
   const app=$('#app');app.innerHTML='';
   const nav=h('nav',{class:'snav-list'},...UI_NAV.map(([k,l,href])=>h('a',{class:'ni'+(k===active?' on':''),href,html:uiSvg(UI_NI[k])+'<span>'+l+'</span>'})));
   const aside=h('aside',{class:'snav'},h('div',{class:'snav-in'},
-    h('a',{class:'brand',href:'#home'},h('img',{src:UI_LOGO,alt:'MedPazyl'}),h('span',{},'MedPazyl',h('small',{},'Медицина академиясы'))),
+    h('a',{class:'brand',href:'#home'},h('img',{src:UI_LOGO,alt:'MedPazyl'}),h('span',{},'MedPazyl',h('small',{},'1-курс · Органикалық химия'))),
     nav,
     h('div',{class:'scard'},h('b',{},'Telegram-арна'),h('span',{},'Жаңа тесттер, кодтар және хабарландырулар осында.'),h('a',{href:TELEGRAM,target:'_blank',rel:'noopener'},'Қосылу'))));
   const main=h('main',{class:'smain'});
   const bnav=h('nav',{class:'bnav'},...UI_NAV.filter(x=>x[0]!=='cards').map(([k,l,href,s])=>h('a',{class:k===active?'on':'',href,html:uiSvg(UI_NI[k])+'<span>'+s+'</span>'})));
   const etop=h('header',{class:'etop'},
-    h('a',{class:'brand',href:'#home'},h('img',{src:UI_LOGO,alt:'MedPazyl'}),h('span',{},'MedPazyl',h('small',{},'Медицина академиясы'))),
+    h('a',{class:'brand',href:'#home'},h('img',{src:UI_LOGO,alt:'MedPazyl'}),h('span',{},'MedPazyl',h('small',{},'1-курс · Органикалық химия'))),
     h('nav',{class:'enav'},...UI_NAV.map(([k,l,href])=>h('a',{class:k===active?'on':'',href,html:uiSvg(UI_NI[k])+'<span>'+l+'</span>'}))));
   app.append(h('div',{class:'shell'},aside,h('div',{class:'scol'},etop,topbar(),main,uiFooter())),bnav);
   return main}
